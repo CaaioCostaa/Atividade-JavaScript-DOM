@@ -1,0 +1,105 @@
+/* Configurações gerais */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 30px 15px;
+    font-family: Arial, sans-serif;
+    background-color: #f1f4f8;
+    color: #333;
+    text-align: center;
+}
+
+/* Título principal */
+h1 {
+    color: #183153;
+    margin-bottom: 30px;
+}
+
+/* Blocos dos exercícios */
+section {
+    background-color: white;
+    max-width: 650px;
+    margin: 20px auto;
+    padding: 25px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+}
+
+/* Títulos */
+h2 {
+    color: #24476b;
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+
+/* Campos de texto */
+input {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    margin: 5px;
+    max-width: 100%;
+}
+
+/* Botões */
+button {
+    padding: 10px 16px;
+    background-color: #24476b;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin: 5px;
+}
+
+button:hover {
+    background-color: #18334f;
+}
+
+/* Caixa do exercício 5 */
+.caixa {
+    background-color: lightgray;
+    padding: 20px;
+    max-width: 250px;
+    margin: 10px auto;
+    border-radius: 5px;
+}
+
+.ativa {
+    background-color: lightgreen;
+}
+
+/* Listas */
+ul {
+    list-style-position: inside;
+    padding: 0;
+}
+
+li {
+    margin: 8px;
+}
+
+/* Formulário */
+form {
+    margin: 10px auto;
+}
+
+/* Ajuste para celulares */
+@media (max-width: 600px) {
+
+    body {
+        padding: 15px 10px;
+    }
+
+    section {
+        padding: 18px;
+    }
+
+    h1 {
+        font-size: 25px;
+    }
+
+}
